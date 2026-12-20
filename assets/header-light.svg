@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Sachin Abinash — Software Engineer (AI and Full-Stack)">
+  <rect width="880" height="210" fill="#FFFFFF" />
+  <rect x="1" y="1" width="878" height="208" fill="none" stroke="#111111" stroke-width="2" />
+
+  <!-- Subtle architectural vertical guides -->
+  <line x1="600" y1="0" x2="600" y2="162" stroke="#E4E4E7" stroke-width="1" />
+  <line x1="0" y1="162" x2="880" y2="162" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Top eyebrow row -->
+  <rect x="36" y="34" width="10" height="10" fill="#E8531E" />
+  <text
+    x="56"
+    y="43"
+    fill="#C43D0E"
+    font-family="'JetBrains Mono', ui-monospace, Consolas, 'Liberation Mono', monospace"
+    font-size="11"
+    font-weight="700"
+    letter-spacing="2"
+  >00 / GITHUB PROFILE</text>
+
+  <text
+    x="844"
+    y="43"
+    text-anchor="end"
+    fill="#6B6B6B"
+    font-family="'JetBrains Mono', ui-monospace, Consolas, 'Liberation Mono', monospace"
+    font-size="11"
+    font-weight="500"
+    letter-spacing="1.5"
+  >CHENNAI · INDIA</text>
+
+  <!-- Main display title -->
+  <text
+    x="34"
+    y="104"
+    fill="#0A0A0A"
+    font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+    font-size="44"
+    font-weight="800"
+    letter-spacing="-1.2"
+  >SACHIN ABINASH<tspan fill="#E8531E">.</tspan></text>
+
+  <!-- Subtitle -->
+  <text
+    x="36"
+    y="136"
+    fill="#525252"
+    font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+    font-size="17"
+    font-weight="500"
+  >Software Engineer — AI &amp; Full-Stack</text>
+
+  <!-- Right-side status column -->
+  <rect x="624" y="72" width="8" height="8" fill="#E8531E" />
+  <text
+    x="640"
+    y="80"
+    fill="#0A0A0A"
+    font-family="'JetBrains Mono', ui-monospace, Consolas, 'Liberation Mono', monospace"
+    font-size="11"
+    font-weight="700"
+    letter-spacing="1.2"
+  >OPEN TO ROLES</text>
+  <text
+    x="624"
+    y="104"
+    fill="#525252"
+    font-family="'JetBrains Mono', ui-monospace, Consolas, 'Liberation Mono', monospace"
+    font-size="11"
+  >B.Tech AI &amp; DS · May 2027</text>
+  <text
+    x="624"
+    y="124"
+    fill="#6B6B6B"
+    font-family="'JetBrains Mono', ui-monospace, Consolas, 'Liberation Mono', monospace"
+    font-size="11"
+  >thesachinabinash.github.io</text>
+
+  <!-- Bottom capability strip -->
+  <text
+    x="36"
+    y="190"
+    fill="#525252"
+    font-family="'JetBrains Mono', ui-monospace, Consolas, 'Liberation Mono', monospace"
+    font-size="11"
+    font-weight="600"
+    letter-spacing="1.4"
+  >LOCAL LLM / VLM   ·   INT8 EDGE ML   ·   FULL-STACK WEB &amp; MOBILE   ·   SELF-HOSTED INFRA</text>
+</svg>
