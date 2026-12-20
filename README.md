@@ -4,13 +4,13 @@
 </picture>
 
 <p align="left">
-  <a href="https://thesachinabinash.github.io"><strong>Portfolio ↗</strong></a>
+  <a href="https://thesachinabinash.github.io"><strong>Portfolio</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://thesachinabinash.github.io/assets/Sachin_Abinash_Resume.pdf"><strong>Resume (PDF) ↗</strong></a>
+  <a href="https://thesachinabinash.github.io/assets/Sachin_Abinash_Resume.pdf"><strong>Resume (PDF)</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/sachin-abinash-7150582b7/"><strong>LinkedIn ↗</strong></a>
+  <a href="https://www.linkedin.com/in/sachin-abinash-7150582b7/"><strong>LinkedIn</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:thesachinabinash@gmail.com"><strong>Email ↗</strong></a>
+  <a href="mailto:thesachinabinash@gmail.com"><strong>Email</strong></a>
 </p>
 
 ---
