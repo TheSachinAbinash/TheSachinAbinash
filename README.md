@@ -24,7 +24,6 @@ AI & Data Science undergraduate (`May 2027`) and full-stack software engineer fo
 | [**`re:Focus`**](https://github.com/TheSachinAbinash/refocus-model-idp) | Edge-to-app person & speech sensing system *(Patent Granted)* | INT8 TFLite (`93.2%` speech · `75.3%` person) · FastAPI · React dashboards · EN/TA Android app |
 | [**`NCERT Learning Companion`**](https://github.com/TheSachinAbinash/ncert_learning_chatbot) | Offline curriculum ingestion & exact-citation lookup | Resumable PDF/Image/PPTX jobs · Source Studio review · SQLite citations · Qwen & Gemma VLMs |
 | [**`Vriksha Storefront`**](https://github.com/TheSachinAbinash/vriksha-website-redesign) | Mobile-first 330-piece static craft catalogue | `−90%` payload (`268 KiB`) · `4.2×` faster mobile LCP · SHA-256 asset manifests · Playwright CI |
-| [**`thesachinabinash.github.io`**](https://github.com/TheSachinAbinash/TheSachinAbinash.github.io) | Dark-first Bold Swiss Editorial portfolio | Zero-build HTML/CSS/JS · Resume-matched typography · Deep-linkable case studies |
 
 ### Beyond Public Repos
 
